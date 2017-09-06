@@ -1,4 +1,3 @@
-# To do :
 ------
 1. [ ] Optimization of coarse-graining
 2. [ ] Produce better documentation
